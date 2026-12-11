@@ -163,6 +163,9 @@ nav.main a.book:hover{background:transparent;color:var(--ivory);opacity:1}
 .detail p{margin:0;color:var(--mut-l)}
 .detail a{text-decoration:none;border-bottom:1px solid currentColor}
 .map{border:1px solid var(--line-l);width:100%;height:440px;filter:grayscale(1) contrast(1.05)}
+.map-caption{margin:10px 0 0;font-size:.82rem;color:var(--mut-l)}
+.map-caption a{text-decoration:underline;text-underline-offset:3px;transition:opacity .3s}
+.map-caption a:hover{opacity:.55}
 .map-note{margin-top:16px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 
 .ig-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:clamp(36px,5vw,64px)}
@@ -449,7 +452,8 @@ footer h3{font-size:.7rem;letter-spacing:.3em;margin-bottom:20px;color:var(--mut
           </p>
         </div>
         <div>
-          <iframe class="map" title="Google Map — 1924 Danforth Avenue, Toronto" src="https://www.google.com/maps?q=1924%20Danforth%20Avenue%2C%20Toronto%2C%20Ontario&output=embed" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe class="map" title="Map — 1924 Danforth Avenue, Toronto" src="https://www.openstreetmap.org/export/embed.html?bbox=-79.32425%2C43.68122%2C-79.30825%2C43.68922&layer=mapnik&marker=43.68522%2C-79.31625" loading="eager"></iframe>
+          <p class="map-caption"><a href="https://www.google.com/maps/search/?api=1&query=1924+Danforth+Avenue+Toronto" target="_blank" rel="noopener">View larger map</a></p>
           <div class="map-note">
             <a class="tlink" href="https://www.google.com/maps/dir/?api=1&destination=1924%20Danforth%20Avenue%2C%20Toronto%2C%20Ontario" target="_blank" rel="noopener">Get Directions</a>
           </div>
@@ -641,7 +645,8 @@ footer h3{font-size:.7rem;letter-spacing:.3em;margin-bottom:20px;color:var(--mut
           <div class="detail"><h3>Public Transit</h3><p>Conveniently located near Woodbine subway station on TTC Line 2.</p></div>
         </div>
         <div>
-          <iframe class="map" title="Google Map — 1924 Danforth Avenue, Toronto" src="https://www.google.com/maps?q=1924%20Danforth%20Avenue%2C%20Toronto%2C%20Ontario&output=embed" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe class="map" title="Map — 1924 Danforth Avenue, Toronto" src="https://www.openstreetmap.org/export/embed.html?bbox=-79.32425%2C43.68122%2C-79.30825%2C43.68922&layer=mapnik&marker=43.68522%2C-79.31625" loading="eager"></iframe>
+          <p class="map-caption"><a href="https://www.google.com/maps/search/?api=1&query=1924+Danforth+Avenue+Toronto" target="_blank" rel="noopener">View larger map</a></p>
           <div class="map-note">
             <a class="btn dark" href="https://www.google.com/maps/dir/?api=1&destination=1924%20Danforth%20Avenue%2C%20Toronto%2C%20Ontario" target="_blank" rel="noopener">Get Directions</a>
           </div>
